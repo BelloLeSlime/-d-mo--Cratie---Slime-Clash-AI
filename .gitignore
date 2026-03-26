@@ -1,0 +1,8 @@
+.venv/
+.idea
+.env
+save.json
+dist/
+build/
+main.spec
+__pycache__/

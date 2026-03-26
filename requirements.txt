@@ -1,0 +1,6 @@
+huggingface-hub
+deep-translator
+python-dotenv
+pygame
+numpy
+sounddevice
